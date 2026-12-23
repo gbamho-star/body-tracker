@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+
+# Downloaded automatically on the first run
+*.task
+*.part
+
+# Recordings
+*.csv
+*.mp4
